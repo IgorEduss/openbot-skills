@@ -20,6 +20,12 @@
 
 Para fixar uma revisão, substitua `main` pelo identificador completo do commit. Use a URL do repositório inteiro apenas se quiser consultar o catálogo completo.
 
+## Uso e atualização
+
+Em consultas, preserve os registros. Em uma simulação individual, descreva as decisões sem acionar outros agentes. Um teste de integração pode incluir mensagens reais com conteúdo fictício quando o usuário autorizar expressamente os participantes e a finalidade. Encerre a troca ao concluir o teste. A operação regular segue as permissões e as instruções privadas de cada perfil.
+
+Publicar uma revisão não atualiza as cópias instaladas. Antes de importar, compare o conteúdo, preserve personalizações e mantenha a revisão anterior disponível para recuperação. Confira o resultado no perfil de destino.
+
 ## Configuração local
 
 Defina nas instruções privadas do agente as fontes autorizadas, os limites de leitura e escrita, os responsáveis, os critérios de aprovação e os horários aplicáveis. As habilidades não configuram conectores, permissões ou automações. Na ausência de um dado obrigatório, peça a informação mínima e não invente registros.
